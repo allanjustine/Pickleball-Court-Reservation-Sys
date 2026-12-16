@@ -1,0 +1,50 @@
+A. Customer Module
+
+Customer registration and login
+
+View available pickleball courts
+
+View available time slots
+
+Select booking date and time
+
+Online reservation
+
+Payment and booking confirmation
+
+Booking history
+
+Cancel or reschedule reservations
+
+ 
+B. Admin Module
+
+Dashboard and analytics
+
+Manage courts
+
+Manage booking schedules
+
+Set hourly court rates
+
+Approve or reject reservations
+
+Manage customers
+
+Manage payments
+
+Reports and revenue tracking
+ 
+C. Booking Management
+
+Real-time availability
+
+Prevent double bookings
+
+Booking reference numbers
+
+Booking status tracking
+
+Email notifications
+
+Payment status tracking
